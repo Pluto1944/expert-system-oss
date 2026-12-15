@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+manager/chat-registry.json
+experts/*/memory/
